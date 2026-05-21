@@ -1,0 +1,4173 @@
+{
+  "101_2022-09": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2022-09",
+    "count": 1
+  },
+  "101_2022-10": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2022-10",
+    "count": 83
+  },
+  "101_2022-11": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2022-11",
+    "count": 404
+  },
+  "101_2022-12": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2022-12",
+    "count": 668
+  },
+  "101_2023-01": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2023-01",
+    "count": 287
+  },
+  "101_2023-02": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2023-02",
+    "count": 286
+  },
+  "101_2023-03": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2023-03",
+    "count": 541
+  },
+  "101_2023-04": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2023-04",
+    "count": 586
+  },
+  "101_2023-05": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2023-05",
+    "count": 738
+  },
+  "101_2023-06": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2023-06",
+    "count": 892
+  },
+  "101_2023-07": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2023-07",
+    "count": 871
+  },
+  "101_2023-08": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2023-08",
+    "count": 1016
+  },
+  "101_2023-09": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2023-09",
+    "count": 780
+  },
+  "101_2023-10": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2023-10",
+    "count": 867
+  },
+  "101_2023-11": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2023-11",
+    "count": 1151
+  },
+  "101_2023-12": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2023-12",
+    "count": 1460
+  },
+  "101_2024-01": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2024-01",
+    "count": 647
+  },
+  "101_2024-02": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2024-02",
+    "count": 373
+  },
+  "101_2024-03": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2024-03",
+    "count": 458
+  },
+  "101_2024-04": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2024-04",
+    "count": 534
+  },
+  "101_2024-05": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2024-05",
+    "count": 671
+  },
+  "101_2024-06": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2024-06",
+    "count": 722
+  },
+  "101_2024-07": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2024-07",
+    "count": 928
+  },
+  "101_2024-08": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2024-08",
+    "count": 1054
+  },
+  "101_2024-09": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2024-09",
+    "count": 768
+  },
+  "101_2024-10": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2024-10",
+    "count": 1047
+  },
+  "101_2024-11": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2024-11",
+    "count": 1133
+  },
+  "101_2024-12": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2024-12",
+    "count": 1438
+  },
+  "101_2025-01": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2025-01",
+    "count": 387
+  },
+  "101_2025-02": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2025-02",
+    "count": 346
+  },
+  "101_2025-03": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2025-03",
+    "count": 525
+  },
+  "101_2025-04": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2025-04",
+    "count": 565
+  },
+  "101_2025-05": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2025-05",
+    "count": 570
+  },
+  "101_2025-06": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2025-06",
+    "count": 739
+  },
+  "101_2025-07": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2025-07",
+    "count": 632
+  },
+  "101_2025-08": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2025-08",
+    "count": 277
+  },
+  "101_2025-09": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2025-09",
+    "count": 130
+  },
+  "101_2025-10": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2025-10",
+    "count": 71
+  },
+  "101_2025-11": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2025-11",
+    "count": 21
+  },
+  "101_2025-12": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2025-12",
+    "count": 13
+  },
+  "101_2026-01": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2026-01",
+    "count": 5
+  },
+  "101_2026-02": {
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "month": "2026-02",
+    "count": 5
+  },
+  "103_2022-09": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2022-09",
+    "count": 0
+  },
+  "103_2022-10": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2022-10",
+    "count": 24
+  },
+  "103_2022-11": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2022-11",
+    "count": 75
+  },
+  "103_2022-12": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2022-12",
+    "count": 114
+  },
+  "103_2023-01": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2023-01",
+    "count": 51
+  },
+  "103_2023-02": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2023-02",
+    "count": 47
+  },
+  "103_2023-03": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2023-03",
+    "count": 107
+  },
+  "103_2023-04": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2023-04",
+    "count": 138
+  },
+  "103_2023-05": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2023-05",
+    "count": 109
+  },
+  "103_2023-06": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2023-06",
+    "count": 160
+  },
+  "103_2023-07": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2023-07",
+    "count": 186
+  },
+  "103_2023-08": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2023-08",
+    "count": 154
+  },
+  "103_2023-09": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2023-09",
+    "count": 133
+  },
+  "103_2023-10": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2023-10",
+    "count": 199
+  },
+  "103_2023-11": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2023-11",
+    "count": 186
+  },
+  "103_2023-12": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2023-12",
+    "count": 258
+  },
+  "103_2024-01": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2024-01",
+    "count": 221
+  },
+  "103_2024-02": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2024-02",
+    "count": 110
+  },
+  "103_2024-03": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2024-03",
+    "count": 79
+  },
+  "103_2024-04": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2024-04",
+    "count": 112
+  },
+  "103_2024-05": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2024-05",
+    "count": 143
+  },
+  "103_2024-06": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2024-06",
+    "count": 140
+  },
+  "103_2024-07": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2024-07",
+    "count": 163
+  },
+  "103_2024-08": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2024-08",
+    "count": 160
+  },
+  "103_2024-09": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2024-09",
+    "count": 178
+  },
+  "103_2024-10": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2024-10",
+    "count": 170
+  },
+  "103_2024-11": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2024-11",
+    "count": 219
+  },
+  "103_2024-12": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2024-12",
+    "count": 285
+  },
+  "103_2025-01": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2025-01",
+    "count": 89
+  },
+  "103_2025-02": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2025-02",
+    "count": 82
+  },
+  "103_2025-03": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2025-03",
+    "count": 91
+  },
+  "103_2025-04": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2025-04",
+    "count": 123
+  },
+  "103_2025-05": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2025-05",
+    "count": 138
+  },
+  "103_2025-06": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2025-06",
+    "count": 170
+  },
+  "103_2025-07": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2025-07",
+    "count": 94
+  },
+  "103_2025-08": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2025-08",
+    "count": 26
+  },
+  "103_2025-09": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2025-09",
+    "count": 10
+  },
+  "103_2025-10": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2025-10",
+    "count": 5
+  },
+  "103_2025-11": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2025-11",
+    "count": 3
+  },
+  "103_2025-12": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2025-12",
+    "count": 3
+  },
+  "103_2026-01": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2026-01",
+    "count": 0
+  },
+  "103_2026-02": {
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "month": "2026-02",
+    "count": 0
+  },
+  "107_2022-09": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2022-09",
+    "count": 0
+  },
+  "107_2022-10": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2022-10",
+    "count": 5
+  },
+  "107_2022-11": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2022-11",
+    "count": 16
+  },
+  "107_2022-12": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2022-12",
+    "count": 36
+  },
+  "107_2023-01": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2023-01",
+    "count": 18
+  },
+  "107_2023-02": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2023-02",
+    "count": 36
+  },
+  "107_2023-03": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2023-03",
+    "count": 83
+  },
+  "107_2023-04": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2023-04",
+    "count": 60
+  },
+  "107_2023-05": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2023-05",
+    "count": 78
+  },
+  "107_2023-06": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2023-06",
+    "count": 64
+  },
+  "107_2023-07": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2023-07",
+    "count": 84
+  },
+  "107_2023-08": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2023-08",
+    "count": 92
+  },
+  "107_2023-09": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2023-09",
+    "count": 73
+  },
+  "107_2023-10": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2023-10",
+    "count": 91
+  },
+  "107_2023-11": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2023-11",
+    "count": 83
+  },
+  "107_2023-12": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2023-12",
+    "count": 154
+  },
+  "107_2024-01": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2024-01",
+    "count": 121
+  },
+  "107_2024-02": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2024-02",
+    "count": 28
+  },
+  "107_2024-03": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2024-03",
+    "count": 36
+  },
+  "107_2024-04": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2024-04",
+    "count": 47
+  },
+  "107_2024-05": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2024-05",
+    "count": 63
+  },
+  "107_2024-06": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2024-06",
+    "count": 96
+  },
+  "107_2024-07": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2024-07",
+    "count": 87
+  },
+  "107_2024-08": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2024-08",
+    "count": 105
+  },
+  "107_2024-09": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2024-09",
+    "count": 92
+  },
+  "107_2024-10": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2024-10",
+    "count": 141
+  },
+  "107_2024-11": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2024-11",
+    "count": 111
+  },
+  "107_2024-12": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2024-12",
+    "count": 212
+  },
+  "107_2025-01": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2025-01",
+    "count": 76
+  },
+  "107_2025-02": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2025-02",
+    "count": 73
+  },
+  "107_2025-03": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2025-03",
+    "count": 67
+  },
+  "107_2025-04": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2025-04",
+    "count": 70
+  },
+  "107_2025-05": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2025-05",
+    "count": 70
+  },
+  "107_2025-06": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2025-06",
+    "count": 53
+  },
+  "107_2025-07": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2025-07",
+    "count": 39
+  },
+  "107_2025-08": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2025-08",
+    "count": 14
+  },
+  "107_2025-09": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2025-09",
+    "count": 7
+  },
+  "107_2025-10": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2025-10",
+    "count": 0
+  },
+  "107_2025-11": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2025-11",
+    "count": 3
+  },
+  "107_2025-12": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2025-12",
+    "count": 0
+  },
+  "107_2026-01": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2026-01",
+    "count": 0
+  },
+  "107_2026-02": {
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "month": "2026-02",
+    "count": 0
+  },
+  "109_2022-09": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2022-09",
+    "count": 0
+  },
+  "109_2022-10": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2022-10",
+    "count": 6
+  },
+  "109_2022-11": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2022-11",
+    "count": 32
+  },
+  "109_2022-12": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2022-12",
+    "count": 109
+  },
+  "109_2023-01": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2023-01",
+    "count": 17
+  },
+  "109_2023-02": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2023-02",
+    "count": 9
+  },
+  "109_2023-03": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2023-03",
+    "count": 9
+  },
+  "109_2023-04": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2023-04",
+    "count": 24
+  },
+  "109_2023-05": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2023-05",
+    "count": 47
+  },
+  "109_2023-06": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2023-06",
+    "count": 35
+  },
+  "109_2023-07": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2023-07",
+    "count": 27
+  },
+  "109_2023-08": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2023-08",
+    "count": 58
+  },
+  "109_2023-09": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2023-09",
+    "count": 65
+  },
+  "109_2023-10": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2023-10",
+    "count": 48
+  },
+  "109_2023-11": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2023-11",
+    "count": 69
+  },
+  "109_2023-12": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2023-12",
+    "count": 173
+  },
+  "109_2024-01": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2024-01",
+    "count": 83
+  },
+  "109_2024-02": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2024-02",
+    "count": 13
+  },
+  "109_2024-03": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2024-03",
+    "count": 19
+  },
+  "109_2024-04": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2024-04",
+    "count": 21
+  },
+  "109_2024-05": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2024-05",
+    "count": 30
+  },
+  "109_2024-06": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2024-06",
+    "count": 21
+  },
+  "109_2024-07": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2024-07",
+    "count": 48
+  },
+  "109_2024-08": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2024-08",
+    "count": 61
+  },
+  "109_2024-09": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2024-09",
+    "count": 56
+  },
+  "109_2024-10": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2024-10",
+    "count": 87
+  },
+  "109_2024-11": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2024-11",
+    "count": 100
+  },
+  "109_2024-12": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2024-12",
+    "count": 156
+  },
+  "109_2025-01": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2025-01",
+    "count": 36
+  },
+  "109_2025-02": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2025-02",
+    "count": 14
+  },
+  "109_2025-03": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2025-03",
+    "count": 28
+  },
+  "109_2025-04": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2025-04",
+    "count": 56
+  },
+  "109_2025-05": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2025-05",
+    "count": 50
+  },
+  "109_2025-06": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2025-06",
+    "count": 39
+  },
+  "109_2025-07": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2025-07",
+    "count": 15
+  },
+  "109_2025-08": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2025-08",
+    "count": 8
+  },
+  "109_2025-09": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2025-09",
+    "count": 2
+  },
+  "109_2025-10": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2025-10",
+    "count": 7
+  },
+  "109_2025-11": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2025-11",
+    "count": 92
+  },
+  "109_2025-12": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2025-12",
+    "count": 5
+  },
+  "109_2026-01": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2026-01",
+    "count": 5
+  },
+  "109_2026-02": {
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "month": "2026-02",
+    "count": 0
+  },
+  "111_2022-09": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2022-09",
+    "count": 0
+  },
+  "111_2022-10": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2022-10",
+    "count": 1
+  },
+  "111_2022-11": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2022-11",
+    "count": 2
+  },
+  "111_2022-12": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2022-12",
+    "count": 22
+  },
+  "111_2023-01": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2023-01",
+    "count": 13
+  },
+  "111_2023-02": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2023-02",
+    "count": 4
+  },
+  "111_2023-03": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2023-03",
+    "count": 3
+  },
+  "111_2023-04": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2023-04",
+    "count": 8
+  },
+  "111_2023-05": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2023-05",
+    "count": 14
+  },
+  "111_2023-06": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2023-06",
+    "count": 9
+  },
+  "111_2023-07": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2023-07",
+    "count": 14
+  },
+  "111_2023-08": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2023-08",
+    "count": 12
+  },
+  "111_2023-09": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2023-09",
+    "count": 13
+  },
+  "111_2023-10": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2023-10",
+    "count": 12
+  },
+  "111_2023-11": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2023-11",
+    "count": 14
+  },
+  "111_2023-12": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2023-12",
+    "count": 33
+  },
+  "111_2024-01": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2024-01",
+    "count": 17
+  },
+  "111_2024-02": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2024-02",
+    "count": 6
+  },
+  "111_2024-03": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2024-03",
+    "count": 7
+  },
+  "111_2024-04": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2024-04",
+    "count": 8
+  },
+  "111_2024-05": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2024-05",
+    "count": 6
+  },
+  "111_2024-06": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2024-06",
+    "count": 11
+  },
+  "111_2024-07": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2024-07",
+    "count": 16
+  },
+  "111_2024-08": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2024-08",
+    "count": 14
+  },
+  "111_2024-09": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2024-09",
+    "count": 13
+  },
+  "111_2024-10": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2024-10",
+    "count": 20
+  },
+  "111_2024-11": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2024-11",
+    "count": 33
+  },
+  "111_2024-12": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2024-12",
+    "count": 33
+  },
+  "111_2025-01": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2025-01",
+    "count": 14
+  },
+  "111_2025-02": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2025-02",
+    "count": 3
+  },
+  "111_2025-03": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2025-03",
+    "count": 14
+  },
+  "111_2025-04": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2025-04",
+    "count": 14
+  },
+  "111_2025-05": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2025-05",
+    "count": 30
+  },
+  "111_2025-06": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2025-06",
+    "count": 15
+  },
+  "111_2025-07": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2025-07",
+    "count": 9
+  },
+  "111_2025-08": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2025-08",
+    "count": 2
+  },
+  "111_2025-09": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2025-09",
+    "count": 0
+  },
+  "111_2025-10": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2025-10",
+    "count": 0
+  },
+  "111_2025-11": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2025-11",
+    "count": 0
+  },
+  "111_2025-12": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2025-12",
+    "count": 0
+  },
+  "111_2026-01": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2026-01",
+    "count": 0
+  },
+  "111_2026-02": {
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "month": "2026-02",
+    "count": 0
+  },
+  "113_2022-09": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2022-09",
+    "count": 0
+  },
+  "113_2022-10": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2022-10",
+    "count": 2
+  },
+  "113_2022-11": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2022-11",
+    "count": 9
+  },
+  "113_2022-12": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2022-12",
+    "count": 27
+  },
+  "113_2023-01": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2023-01",
+    "count": 14
+  },
+  "113_2023-02": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2023-02",
+    "count": 12
+  },
+  "113_2023-03": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2023-03",
+    "count": 30
+  },
+  "113_2023-04": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2023-04",
+    "count": 24
+  },
+  "113_2023-05": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2023-05",
+    "count": 23
+  },
+  "113_2023-06": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2023-06",
+    "count": 31
+  },
+  "113_2023-07": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2023-07",
+    "count": 33
+  },
+  "113_2023-08": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2023-08",
+    "count": 38
+  },
+  "113_2023-09": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2023-09",
+    "count": 25
+  },
+  "113_2023-10": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2023-10",
+    "count": 22
+  },
+  "113_2023-11": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2023-11",
+    "count": 17
+  },
+  "113_2023-12": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2023-12",
+    "count": 43
+  },
+  "113_2024-01": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2024-01",
+    "count": 27
+  },
+  "113_2024-02": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2024-02",
+    "count": 8
+  },
+  "113_2024-03": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2024-03",
+    "count": 11
+  },
+  "113_2024-04": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2024-04",
+    "count": 16
+  },
+  "113_2024-05": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2024-05",
+    "count": 31
+  },
+  "113_2024-06": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2024-06",
+    "count": 10
+  },
+  "113_2024-07": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2024-07",
+    "count": 30
+  },
+  "113_2024-08": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2024-08",
+    "count": 30
+  },
+  "113_2024-09": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2024-09",
+    "count": 25
+  },
+  "113_2024-10": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2024-10",
+    "count": 41
+  },
+  "113_2024-11": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2024-11",
+    "count": 31
+  },
+  "113_2024-12": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2024-12",
+    "count": 54
+  },
+  "113_2025-01": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2025-01",
+    "count": 44
+  },
+  "113_2025-02": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2025-02",
+    "count": 18
+  },
+  "113_2025-03": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2025-03",
+    "count": 23
+  },
+  "113_2025-04": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2025-04",
+    "count": 33
+  },
+  "113_2025-05": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2025-05",
+    "count": 29
+  },
+  "113_2025-06": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2025-06",
+    "count": 35
+  },
+  "113_2025-07": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2025-07",
+    "count": 10
+  },
+  "113_2025-08": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2025-08",
+    "count": 8
+  },
+  "113_2025-09": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2025-09",
+    "count": 3
+  },
+  "113_2025-10": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2025-10",
+    "count": 0
+  },
+  "113_2025-11": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2025-11",
+    "count": 0
+  },
+  "113_2025-12": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2025-12",
+    "count": 0
+  },
+  "113_2026-01": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2026-01",
+    "count": 0
+  },
+  "113_2026-02": {
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "month": "2026-02",
+    "count": 0
+  },
+  "115_2022-09": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2022-09",
+    "count": 0
+  },
+  "115_2022-10": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2022-10",
+    "count": 5
+  },
+  "115_2022-11": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2022-11",
+    "count": 22
+  },
+  "115_2022-12": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2022-12",
+    "count": 27
+  },
+  "115_2023-01": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2023-01",
+    "count": 23
+  },
+  "115_2023-02": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2023-02",
+    "count": 16
+  },
+  "115_2023-03": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2023-03",
+    "count": 24
+  },
+  "115_2023-04": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2023-04",
+    "count": 25
+  },
+  "115_2023-05": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2023-05",
+    "count": 32
+  },
+  "115_2023-06": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2023-06",
+    "count": 35
+  },
+  "115_2023-07": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2023-07",
+    "count": 30
+  },
+  "115_2023-08": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2023-08",
+    "count": 47
+  },
+  "115_2023-09": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2023-09",
+    "count": 53
+  },
+  "115_2023-10": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2023-10",
+    "count": 41
+  },
+  "115_2023-11": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2023-11",
+    "count": 53
+  },
+  "115_2023-12": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2023-12",
+    "count": 96
+  },
+  "115_2024-01": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2024-01",
+    "count": 63
+  },
+  "115_2024-02": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2024-02",
+    "count": 29
+  },
+  "115_2024-03": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2024-03",
+    "count": 22
+  },
+  "115_2024-04": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2024-04",
+    "count": 21
+  },
+  "115_2024-05": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2024-05",
+    "count": 31
+  },
+  "115_2024-06": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2024-06",
+    "count": 27
+  },
+  "115_2024-07": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2024-07",
+    "count": 48
+  },
+  "115_2024-08": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2024-08",
+    "count": 46
+  },
+  "115_2024-09": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2024-09",
+    "count": 48
+  },
+  "115_2024-10": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2024-10",
+    "count": 61
+  },
+  "115_2024-11": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2024-11",
+    "count": 55
+  },
+  "115_2024-12": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2024-12",
+    "count": 106
+  },
+  "115_2025-01": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2025-01",
+    "count": 67
+  },
+  "115_2025-02": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2025-02",
+    "count": 38
+  },
+  "115_2025-03": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2025-03",
+    "count": 21
+  },
+  "115_2025-04": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2025-04",
+    "count": 40
+  },
+  "115_2025-05": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2025-05",
+    "count": 61
+  },
+  "115_2025-06": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2025-06",
+    "count": 46
+  },
+  "115_2025-07": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2025-07",
+    "count": 49
+  },
+  "115_2025-08": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2025-08",
+    "count": 27
+  },
+  "115_2025-09": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2025-09",
+    "count": 8
+  },
+  "115_2025-10": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2025-10",
+    "count": 1
+  },
+  "115_2025-11": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2025-11",
+    "count": 3
+  },
+  "115_2025-12": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2025-12",
+    "count": 0
+  },
+  "115_2026-01": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2026-01",
+    "count": 0
+  },
+  "115_2026-02": {
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "month": "2026-02",
+    "count": 0
+  },
+  "117_2022-09": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2022-09",
+    "count": 0
+  },
+  "117_2022-10": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2022-10",
+    "count": 10
+  },
+  "117_2022-11": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2022-11",
+    "count": 36
+  },
+  "117_2022-12": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2022-12",
+    "count": 107
+  },
+  "117_2023-01": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2023-01",
+    "count": 84
+  },
+  "117_2023-02": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2023-02",
+    "count": 31
+  },
+  "117_2023-03": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2023-03",
+    "count": 70
+  },
+  "117_2023-04": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2023-04",
+    "count": 43
+  },
+  "117_2023-05": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2023-05",
+    "count": 60
+  },
+  "117_2023-06": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2023-06",
+    "count": 62
+  },
+  "117_2023-07": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2023-07",
+    "count": 65
+  },
+  "117_2023-08": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2023-08",
+    "count": 96
+  },
+  "117_2023-09": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2023-09",
+    "count": 109
+  },
+  "117_2023-10": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2023-10",
+    "count": 133
+  },
+  "117_2023-11": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2023-11",
+    "count": 145
+  },
+  "117_2023-12": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2023-12",
+    "count": 308
+  },
+  "117_2024-01": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2024-01",
+    "count": 186
+  },
+  "117_2024-02": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2024-02",
+    "count": 52
+  },
+  "117_2024-03": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2024-03",
+    "count": 25
+  },
+  "117_2024-04": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2024-04",
+    "count": 41
+  },
+  "117_2024-05": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2024-05",
+    "count": 60
+  },
+  "117_2024-06": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2024-06",
+    "count": 42
+  },
+  "117_2024-07": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2024-07",
+    "count": 63
+  },
+  "117_2024-08": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2024-08",
+    "count": 54
+  },
+  "117_2024-09": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2024-09",
+    "count": 84
+  },
+  "117_2024-10": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2024-10",
+    "count": 98
+  },
+  "117_2024-11": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2024-11",
+    "count": 122
+  },
+  "117_2024-12": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2024-12",
+    "count": 405
+  },
+  "117_2025-01": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2025-01",
+    "count": 40
+  },
+  "117_2025-02": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2025-02",
+    "count": 23
+  },
+  "117_2025-03": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2025-03",
+    "count": 31
+  },
+  "117_2025-04": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2025-04",
+    "count": 39
+  },
+  "117_2025-05": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2025-05",
+    "count": 42
+  },
+  "117_2025-06": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2025-06",
+    "count": 64
+  },
+  "117_2025-07": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2025-07",
+    "count": 31
+  },
+  "117_2025-08": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2025-08",
+    "count": 25
+  },
+  "117_2025-09": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2025-09",
+    "count": 7
+  },
+  "117_2025-10": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2025-10",
+    "count": 0
+  },
+  "117_2025-11": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2025-11",
+    "count": 0
+  },
+  "117_2025-12": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2025-12",
+    "count": 0
+  },
+  "117_2026-01": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2026-01",
+    "count": 0
+  },
+  "117_2026-02": {
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "month": "2026-02",
+    "count": 0
+  },
+  "201_2022-09": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2022-09",
+    "count": 0
+  },
+  "201_2022-10": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2022-10",
+    "count": 0
+  },
+  "201_2022-11": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2022-11",
+    "count": 17
+  },
+  "201_2022-12": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2022-12",
+    "count": 27
+  },
+  "201_2023-01": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2023-01",
+    "count": 21
+  },
+  "201_2023-02": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2023-02",
+    "count": 18
+  },
+  "201_2023-03": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2023-03",
+    "count": 12
+  },
+  "201_2023-04": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2023-04",
+    "count": 12
+  },
+  "201_2023-05": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2023-05",
+    "count": 27
+  },
+  "201_2023-06": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2023-06",
+    "count": 13
+  },
+  "201_2023-07": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2023-07",
+    "count": 37
+  },
+  "201_2023-08": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2023-08",
+    "count": 44
+  },
+  "201_2023-09": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2023-09",
+    "count": 54
+  },
+  "201_2023-10": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2023-10",
+    "count": 40
+  },
+  "201_2023-11": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2023-11",
+    "count": 57
+  },
+  "201_2023-12": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2023-12",
+    "count": 98
+  },
+  "201_2024-01": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2024-01",
+    "count": 42
+  },
+  "201_2024-02": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2024-02",
+    "count": 7
+  },
+  "201_2024-03": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2024-03",
+    "count": 11
+  },
+  "201_2024-04": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2024-04",
+    "count": 8
+  },
+  "201_2024-05": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2024-05",
+    "count": 12
+  },
+  "201_2024-06": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2024-06",
+    "count": 15
+  },
+  "201_2024-07": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2024-07",
+    "count": 19
+  },
+  "201_2024-08": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2024-08",
+    "count": 13
+  },
+  "201_2024-09": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2024-09",
+    "count": 21
+  },
+  "201_2024-10": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2024-10",
+    "count": 42
+  },
+  "201_2024-11": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2024-11",
+    "count": 62
+  },
+  "201_2024-12": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2024-12",
+    "count": 182
+  },
+  "201_2025-01": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2025-01",
+    "count": 23
+  },
+  "201_2025-02": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2025-02",
+    "count": 10
+  },
+  "201_2025-03": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2025-03",
+    "count": 12
+  },
+  "201_2025-04": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2025-04",
+    "count": 12
+  },
+  "201_2025-05": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2025-05",
+    "count": 16
+  },
+  "201_2025-06": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2025-06",
+    "count": 29
+  },
+  "201_2025-07": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2025-07",
+    "count": 8
+  },
+  "201_2025-08": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2025-08",
+    "count": 5
+  },
+  "201_2025-09": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2025-09",
+    "count": 1
+  },
+  "201_2025-10": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2025-10",
+    "count": 0
+  },
+  "201_2025-11": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2025-11",
+    "count": 0
+  },
+  "201_2025-12": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2025-12",
+    "count": 0
+  },
+  "201_2026-01": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2026-01",
+    "count": 0
+  },
+  "201_2026-02": {
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "month": "2026-02",
+    "count": 0
+  },
+  "203_2022-09": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2022-09",
+    "count": 0
+  },
+  "203_2022-10": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2022-10",
+    "count": 0
+  },
+  "203_2022-11": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2022-11",
+    "count": 12
+  },
+  "203_2022-12": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2022-12",
+    "count": 51
+  },
+  "203_2023-01": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2023-01",
+    "count": 19
+  },
+  "203_2023-02": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2023-02",
+    "count": 10
+  },
+  "203_2023-03": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2023-03",
+    "count": 15
+  },
+  "203_2023-04": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2023-04",
+    "count": 20
+  },
+  "203_2023-05": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2023-05",
+    "count": 35
+  },
+  "203_2023-06": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2023-06",
+    "count": 27
+  },
+  "203_2023-07": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2023-07",
+    "count": 17
+  },
+  "203_2023-08": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2023-08",
+    "count": 29
+  },
+  "203_2023-09": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2023-09",
+    "count": 34
+  },
+  "203_2023-10": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2023-10",
+    "count": 28
+  },
+  "203_2023-11": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2023-11",
+    "count": 49
+  },
+  "203_2023-12": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2023-12",
+    "count": 142
+  },
+  "203_2024-01": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2024-01",
+    "count": 73
+  },
+  "203_2024-02": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2024-02",
+    "count": 25
+  },
+  "203_2024-03": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2024-03",
+    "count": 33
+  },
+  "203_2024-04": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2024-04",
+    "count": 16
+  },
+  "203_2024-05": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2024-05",
+    "count": 14
+  },
+  "203_2024-06": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2024-06",
+    "count": 23
+  },
+  "203_2024-07": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2024-07",
+    "count": 12
+  },
+  "203_2024-08": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2024-08",
+    "count": 30
+  },
+  "203_2024-09": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2024-09",
+    "count": 51
+  },
+  "203_2024-10": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2024-10",
+    "count": 56
+  },
+  "203_2024-11": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2024-11",
+    "count": 95
+  },
+  "203_2024-12": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2024-12",
+    "count": 211
+  },
+  "203_2025-01": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2025-01",
+    "count": 22
+  },
+  "203_2025-02": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2025-02",
+    "count": 19
+  },
+  "203_2025-03": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2025-03",
+    "count": 10
+  },
+  "203_2025-04": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2025-04",
+    "count": 39
+  },
+  "203_2025-05": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2025-05",
+    "count": 61
+  },
+  "203_2025-06": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2025-06",
+    "count": 32
+  },
+  "203_2025-07": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2025-07",
+    "count": 4
+  },
+  "203_2025-08": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2025-08",
+    "count": 6
+  },
+  "203_2025-09": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2025-09",
+    "count": 0
+  },
+  "203_2025-10": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2025-10",
+    "count": 0
+  },
+  "203_2025-11": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2025-11",
+    "count": 1
+  },
+  "203_2025-12": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2025-12",
+    "count": 1
+  },
+  "203_2026-01": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2026-01",
+    "count": 0
+  },
+  "203_2026-02": {
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "month": "2026-02",
+    "count": 0
+  },
+  "205_2022-09": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2022-09",
+    "count": 0
+  },
+  "205_2022-10": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2022-10",
+    "count": 8
+  },
+  "205_2022-11": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2022-11",
+    "count": 39
+  },
+  "205_2022-12": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2022-12",
+    "count": 144
+  },
+  "205_2023-01": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2023-01",
+    "count": 46
+  },
+  "205_2023-02": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2023-02",
+    "count": 53
+  },
+  "205_2023-03": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2023-03",
+    "count": 19
+  },
+  "205_2023-04": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2023-04",
+    "count": 45
+  },
+  "205_2023-05": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2023-05",
+    "count": 73
+  },
+  "205_2023-06": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2023-06",
+    "count": 66
+  },
+  "205_2023-07": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2023-07",
+    "count": 59
+  },
+  "205_2023-08": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2023-08",
+    "count": 65
+  },
+  "205_2023-09": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2023-09",
+    "count": 70
+  },
+  "205_2023-10": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2023-10",
+    "count": 90
+  },
+  "205_2023-11": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2023-11",
+    "count": 100
+  },
+  "205_2023-12": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2023-12",
+    "count": 159
+  },
+  "205_2024-01": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2024-01",
+    "count": 86
+  },
+  "205_2024-02": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2024-02",
+    "count": 36
+  },
+  "205_2024-03": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2024-03",
+    "count": 21
+  },
+  "205_2024-04": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2024-04",
+    "count": 14
+  },
+  "205_2024-05": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2024-05",
+    "count": 23
+  },
+  "205_2024-06": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2024-06",
+    "count": 49
+  },
+  "205_2024-07": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2024-07",
+    "count": 76
+  },
+  "205_2024-08": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2024-08",
+    "count": 74
+  },
+  "205_2024-09": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2024-09",
+    "count": 72
+  },
+  "205_2024-10": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2024-10",
+    "count": 95
+  },
+  "205_2024-11": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2024-11",
+    "count": 83
+  },
+  "205_2024-12": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2024-12",
+    "count": 279
+  },
+  "205_2025-01": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2025-01",
+    "count": 51
+  },
+  "205_2025-02": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2025-02",
+    "count": 18
+  },
+  "205_2025-03": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2025-03",
+    "count": 18
+  },
+  "205_2025-04": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2025-04",
+    "count": 39
+  },
+  "205_2025-05": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2025-05",
+    "count": 47
+  },
+  "205_2025-06": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2025-06",
+    "count": 70
+  },
+  "205_2025-07": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2025-07",
+    "count": 37
+  },
+  "205_2025-08": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2025-08",
+    "count": 20
+  },
+  "205_2025-09": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2025-09",
+    "count": 11
+  },
+  "205_2025-10": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2025-10",
+    "count": 2
+  },
+  "205_2025-11": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2025-11",
+    "count": 3
+  },
+  "205_2025-12": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2025-12",
+    "count": 0
+  },
+  "205_2026-01": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2026-01",
+    "count": 0
+  },
+  "205_2026-02": {
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "month": "2026-02",
+    "count": 0
+  },
+  "207_2022-09": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2022-09",
+    "count": 0
+  },
+  "207_2022-10": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2022-10",
+    "count": 3
+  },
+  "207_2022-11": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2022-11",
+    "count": 15
+  },
+  "207_2022-12": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2022-12",
+    "count": 30
+  },
+  "207_2023-01": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2023-01",
+    "count": 20
+  },
+  "207_2023-02": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2023-02",
+    "count": 6
+  },
+  "207_2023-03": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2023-03",
+    "count": 16
+  },
+  "207_2023-04": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2023-04",
+    "count": 28
+  },
+  "207_2023-05": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2023-05",
+    "count": 21
+  },
+  "207_2023-06": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2023-06",
+    "count": 29
+  },
+  "207_2023-07": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2023-07",
+    "count": 31
+  },
+  "207_2023-08": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2023-08",
+    "count": 28
+  },
+  "207_2023-09": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2023-09",
+    "count": 35
+  },
+  "207_2023-10": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2023-10",
+    "count": 41
+  },
+  "207_2023-11": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2023-11",
+    "count": 34
+  },
+  "207_2023-12": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2023-12",
+    "count": 60
+  },
+  "207_2024-01": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2024-01",
+    "count": 25
+  },
+  "207_2024-02": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2024-02",
+    "count": 14
+  },
+  "207_2024-03": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2024-03",
+    "count": 17
+  },
+  "207_2024-04": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2024-04",
+    "count": 6
+  },
+  "207_2024-05": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2024-05",
+    "count": 24
+  },
+  "207_2024-06": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2024-06",
+    "count": 28
+  },
+  "207_2024-07": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2024-07",
+    "count": 30
+  },
+  "207_2024-08": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2024-08",
+    "count": 37
+  },
+  "207_2024-09": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2024-09",
+    "count": 26
+  },
+  "207_2024-10": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2024-10",
+    "count": 28
+  },
+  "207_2024-11": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2024-11",
+    "count": 33
+  },
+  "207_2024-12": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2024-12",
+    "count": 74
+  },
+  "207_2025-01": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2025-01",
+    "count": 9
+  },
+  "207_2025-02": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2025-02",
+    "count": 16
+  },
+  "207_2025-03": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2025-03",
+    "count": 8
+  },
+  "207_2025-04": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2025-04",
+    "count": 6
+  },
+  "207_2025-05": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2025-05",
+    "count": 14
+  },
+  "207_2025-06": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2025-06",
+    "count": 18
+  },
+  "207_2025-07": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2025-07",
+    "count": 5
+  },
+  "207_2025-08": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2025-08",
+    "count": 2
+  },
+  "207_2025-09": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2025-09",
+    "count": 3
+  },
+  "207_2025-10": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2025-10",
+    "count": 0
+  },
+  "207_2025-11": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2025-11",
+    "count": 0
+  },
+  "207_2025-12": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2025-12",
+    "count": 0
+  },
+  "207_2026-01": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2026-01",
+    "count": 0
+  },
+  "207_2026-02": {
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "month": "2026-02",
+    "count": 0
+  },
+  "209_2022-09": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2022-09",
+    "count": 0
+  },
+  "209_2022-10": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2022-10",
+    "count": 6
+  },
+  "209_2022-11": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2022-11",
+    "count": 25
+  },
+  "209_2022-12": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2022-12",
+    "count": 49
+  },
+  "209_2023-01": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2023-01",
+    "count": 12
+  },
+  "209_2023-02": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2023-02",
+    "count": 12
+  },
+  "209_2023-03": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2023-03",
+    "count": 37
+  },
+  "209_2023-04": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2023-04",
+    "count": 29
+  },
+  "209_2023-05": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2023-05",
+    "count": 32
+  },
+  "209_2023-06": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2023-06",
+    "count": 40
+  },
+  "209_2023-07": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2023-07",
+    "count": 47
+  },
+  "209_2023-08": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2023-08",
+    "count": 72
+  },
+  "209_2023-09": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2023-09",
+    "count": 87
+  },
+  "209_2023-10": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2023-10",
+    "count": 80
+  },
+  "209_2023-11": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2023-11",
+    "count": 176
+  },
+  "209_2023-12": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2023-12",
+    "count": 335
+  },
+  "209_2024-01": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2024-01",
+    "count": 60
+  },
+  "209_2024-02": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2024-02",
+    "count": 36
+  },
+  "209_2024-03": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2024-03",
+    "count": 20
+  },
+  "209_2024-04": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2024-04",
+    "count": 17
+  },
+  "209_2024-05": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2024-05",
+    "count": 24
+  },
+  "209_2024-06": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2024-06",
+    "count": 41
+  },
+  "209_2024-07": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2024-07",
+    "count": 40
+  },
+  "209_2024-08": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2024-08",
+    "count": 64
+  },
+  "209_2024-09": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2024-09",
+    "count": 67
+  },
+  "209_2024-10": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2024-10",
+    "count": 85
+  },
+  "209_2024-11": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2024-11",
+    "count": 125
+  },
+  "209_2024-12": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2024-12",
+    "count": 223
+  },
+  "209_2025-01": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2025-01",
+    "count": 34
+  },
+  "209_2025-02": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2025-02",
+    "count": 16
+  },
+  "209_2025-03": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2025-03",
+    "count": 20
+  },
+  "209_2025-04": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2025-04",
+    "count": 25
+  },
+  "209_2025-05": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2025-05",
+    "count": 33
+  },
+  "209_2025-06": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2025-06",
+    "count": 28
+  },
+  "209_2025-07": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2025-07",
+    "count": 19
+  },
+  "209_2025-08": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2025-08",
+    "count": 4
+  },
+  "209_2025-09": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2025-09",
+    "count": 2
+  },
+  "209_2025-10": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2025-10",
+    "count": 2
+  },
+  "209_2025-11": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2025-11",
+    "count": 0
+  },
+  "209_2025-12": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2025-12",
+    "count": 0
+  },
+  "209_2026-01": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2026-01",
+    "count": 0
+  },
+  "209_2026-02": {
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "month": "2026-02",
+    "count": 0
+  },
+  "211_2022-09": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2022-09",
+    "count": 0
+  },
+  "211_2022-10": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2022-10",
+    "count": 7
+  },
+  "211_2022-11": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2022-11",
+    "count": 26
+  },
+  "211_2022-12": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2022-12",
+    "count": 24
+  },
+  "211_2023-01": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2023-01",
+    "count": 13
+  },
+  "211_2023-02": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2023-02",
+    "count": 25
+  },
+  "211_2023-03": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2023-03",
+    "count": 17
+  },
+  "211_2023-04": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2023-04",
+    "count": 16
+  },
+  "211_2023-05": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2023-05",
+    "count": 14
+  },
+  "211_2023-06": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2023-06",
+    "count": 36
+  },
+  "211_2023-07": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2023-07",
+    "count": 32
+  },
+  "211_2023-08": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2023-08",
+    "count": 42
+  },
+  "211_2023-09": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2023-09",
+    "count": 28
+  },
+  "211_2023-10": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2023-10",
+    "count": 37
+  },
+  "211_2023-11": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2023-11",
+    "count": 60
+  },
+  "211_2023-12": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2023-12",
+    "count": 84
+  },
+  "211_2024-01": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2024-01",
+    "count": 37
+  },
+  "211_2024-02": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2024-02",
+    "count": 23
+  },
+  "211_2024-03": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2024-03",
+    "count": 21
+  },
+  "211_2024-04": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2024-04",
+    "count": 26
+  },
+  "211_2024-05": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2024-05",
+    "count": 41
+  },
+  "211_2024-06": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2024-06",
+    "count": 32
+  },
+  "211_2024-07": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2024-07",
+    "count": 32
+  },
+  "211_2024-08": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2024-08",
+    "count": 49
+  },
+  "211_2024-09": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2024-09",
+    "count": 43
+  },
+  "211_2024-10": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2024-10",
+    "count": 68
+  },
+  "211_2024-11": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2024-11",
+    "count": 83
+  },
+  "211_2024-12": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2024-12",
+    "count": 107
+  },
+  "211_2025-01": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2025-01",
+    "count": 24
+  },
+  "211_2025-02": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2025-02",
+    "count": 22
+  },
+  "211_2025-03": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2025-03",
+    "count": 32
+  },
+  "211_2025-04": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2025-04",
+    "count": 30
+  },
+  "211_2025-05": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2025-05",
+    "count": 30
+  },
+  "211_2025-06": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2025-06",
+    "count": 31
+  },
+  "211_2025-07": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2025-07",
+    "count": 16
+  },
+  "211_2025-08": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2025-08",
+    "count": 8
+  },
+  "211_2025-09": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2025-09",
+    "count": 5
+  },
+  "211_2025-10": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2025-10",
+    "count": 0
+  },
+  "211_2025-11": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2025-11",
+    "count": 0
+  },
+  "211_2025-12": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2025-12",
+    "count": 0
+  },
+  "211_2026-01": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2026-01",
+    "count": 1
+  },
+  "211_2026-02": {
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "month": "2026-02",
+    "count": 0
+  },
+  "213_2022-09": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2022-09",
+    "count": 0
+  },
+  "213_2022-10": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2022-10",
+    "count": 8
+  },
+  "213_2022-11": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2022-11",
+    "count": 8
+  },
+  "213_2022-12": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2022-12",
+    "count": 22
+  },
+  "213_2023-01": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2023-01",
+    "count": 17
+  },
+  "213_2023-02": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2023-02",
+    "count": 14
+  },
+  "213_2023-03": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2023-03",
+    "count": 20
+  },
+  "213_2023-04": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2023-04",
+    "count": 20
+  },
+  "213_2023-05": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2023-05",
+    "count": 26
+  },
+  "213_2023-06": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2023-06",
+    "count": 25
+  },
+  "213_2023-07": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2023-07",
+    "count": 23
+  },
+  "213_2023-08": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2023-08",
+    "count": 41
+  },
+  "213_2023-09": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2023-09",
+    "count": 32
+  },
+  "213_2023-10": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2023-10",
+    "count": 27
+  },
+  "213_2023-11": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2023-11",
+    "count": 35
+  },
+  "213_2023-12": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2023-12",
+    "count": 104
+  },
+  "213_2024-01": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2024-01",
+    "count": 41
+  },
+  "213_2024-02": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2024-02",
+    "count": 12
+  },
+  "213_2024-03": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2024-03",
+    "count": 3
+  },
+  "213_2024-04": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2024-04",
+    "count": 20
+  },
+  "213_2024-05": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2024-05",
+    "count": 20
+  },
+  "213_2024-06": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2024-06",
+    "count": 15
+  },
+  "213_2024-07": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2024-07",
+    "count": 15
+  },
+  "213_2024-08": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2024-08",
+    "count": 25
+  },
+  "213_2024-09": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2024-09",
+    "count": 30
+  },
+  "213_2024-10": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2024-10",
+    "count": 50
+  },
+  "213_2024-11": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2024-11",
+    "count": 47
+  },
+  "213_2024-12": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2024-12",
+    "count": 157
+  },
+  "213_2025-01": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2025-01",
+    "count": 24
+  },
+  "213_2025-02": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2025-02",
+    "count": 14
+  },
+  "213_2025-03": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2025-03",
+    "count": 26
+  },
+  "213_2025-04": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2025-04",
+    "count": 27
+  },
+  "213_2025-05": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2025-05",
+    "count": 20
+  },
+  "213_2025-06": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2025-06",
+    "count": 26
+  },
+  "213_2025-07": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2025-07",
+    "count": 7
+  },
+  "213_2025-08": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2025-08",
+    "count": 9
+  },
+  "213_2025-09": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2025-09",
+    "count": 2
+  },
+  "213_2025-10": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2025-10",
+    "count": 0
+  },
+  "213_2025-11": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2025-11",
+    "count": 0
+  },
+  "213_2025-12": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2025-12",
+    "count": 0
+  },
+  "213_2026-01": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2026-01",
+    "count": 0
+  },
+  "213_2026-02": {
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "month": "2026-02",
+    "count": 0
+  },
+  "215_2022-09": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2022-09",
+    "count": 0
+  },
+  "215_2022-10": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2022-10",
+    "count": 17
+  },
+  "215_2022-11": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2022-11",
+    "count": 55
+  },
+  "215_2022-12": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2022-12",
+    "count": 67
+  },
+  "215_2023-01": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2023-01",
+    "count": 49
+  },
+  "215_2023-02": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2023-02",
+    "count": 28
+  },
+  "215_2023-03": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2023-03",
+    "count": 57
+  },
+  "215_2023-04": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2023-04",
+    "count": 49
+  },
+  "215_2023-05": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2023-05",
+    "count": 68
+  },
+  "215_2023-06": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2023-06",
+    "count": 86
+  },
+  "215_2023-07": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2023-07",
+    "count": 63
+  },
+  "215_2023-08": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2023-08",
+    "count": 117
+  },
+  "215_2023-09": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2023-09",
+    "count": 67
+  },
+  "215_2023-10": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2023-10",
+    "count": 70
+  },
+  "215_2023-11": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2023-11",
+    "count": 111
+  },
+  "215_2023-12": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2023-12",
+    "count": 173
+  },
+  "215_2024-01": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2024-01",
+    "count": 99
+  },
+  "215_2024-02": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2024-02",
+    "count": 32
+  },
+  "215_2024-03": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2024-03",
+    "count": 48
+  },
+  "215_2024-04": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2024-04",
+    "count": 51
+  },
+  "215_2024-05": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2024-05",
+    "count": 74
+  },
+  "215_2024-06": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2024-06",
+    "count": 79
+  },
+  "215_2024-07": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2024-07",
+    "count": 89
+  },
+  "215_2024-08": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2024-08",
+    "count": 97
+  },
+  "215_2024-09": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2024-09",
+    "count": 81
+  },
+  "215_2024-10": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2024-10",
+    "count": 78
+  },
+  "215_2024-11": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2024-11",
+    "count": 131
+  },
+  "215_2024-12": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2024-12",
+    "count": 184
+  },
+  "215_2025-01": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2025-01",
+    "count": 150
+  },
+  "215_2025-02": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2025-02",
+    "count": 37
+  },
+  "215_2025-03": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2025-03",
+    "count": 58
+  },
+  "215_2025-04": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2025-04",
+    "count": 50
+  },
+  "215_2025-05": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2025-05",
+    "count": 50
+  },
+  "215_2025-06": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2025-06",
+    "count": 50
+  },
+  "215_2025-07": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2025-07",
+    "count": 34
+  },
+  "215_2025-08": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2025-08",
+    "count": 17
+  },
+  "215_2025-09": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2025-09",
+    "count": 7
+  },
+  "215_2025-10": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2025-10",
+    "count": 0
+  },
+  "215_2025-11": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2025-11",
+    "count": 3
+  },
+  "215_2025-12": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2025-12",
+    "count": 0
+  },
+  "215_2026-01": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2026-01",
+    "count": 0
+  },
+  "215_2026-02": {
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "month": "2026-02",
+    "count": 1
+  },
+  "217_2022-09": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2022-09",
+    "count": 0
+  },
+  "217_2022-10": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2022-10",
+    "count": 8
+  },
+  "217_2022-11": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2022-11",
+    "count": 28
+  },
+  "217_2022-12": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2022-12",
+    "count": 49
+  },
+  "217_2023-01": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2023-01",
+    "count": 18
+  },
+  "217_2023-02": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2023-02",
+    "count": 24
+  },
+  "217_2023-03": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2023-03",
+    "count": 22
+  },
+  "217_2023-04": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2023-04",
+    "count": 28
+  },
+  "217_2023-05": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2023-05",
+    "count": 30
+  },
+  "217_2023-06": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2023-06",
+    "count": 50
+  },
+  "217_2023-07": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2023-07",
+    "count": 56
+  },
+  "217_2023-08": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2023-08",
+    "count": 62
+  },
+  "217_2023-09": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2023-09",
+    "count": 52
+  },
+  "217_2023-10": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2023-10",
+    "count": 58
+  },
+  "217_2023-11": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2023-11",
+    "count": 73
+  },
+  "217_2023-12": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2023-12",
+    "count": 84
+  },
+  "217_2024-01": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2024-01",
+    "count": 60
+  },
+  "217_2024-02": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2024-02",
+    "count": 23
+  },
+  "217_2024-03": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2024-03",
+    "count": 19
+  },
+  "217_2024-04": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2024-04",
+    "count": 18
+  },
+  "217_2024-05": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2024-05",
+    "count": 37
+  },
+  "217_2024-06": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2024-06",
+    "count": 45
+  },
+  "217_2024-07": {
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "month": "2024-07",
+    "count": -1,
+    "error": "HTTPConnectionPool(host='localhost', port=58802): Max retries exceeded with url: /session/709dcf82b402b802f9e412e963fa02f8/execute/sync (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000257F3165BA0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))"
+  }
+}

@@ -1,0 +1,380 @@
+{
+  "prov_101": {
+    "type": "province",
+    "province_code": "101",
+    "province_name": "Thành phố Hà Nội",
+    "count": 6818
+  },
+  "prov_103": {
+    "type": "province",
+    "province_code": "103",
+    "province_name": "Thành phố Hải Phòng",
+    "count": 1334
+  },
+  "prov_107": {
+    "type": "province",
+    "province_code": "107",
+    "province_name": "Tỉnh Hải Dương",
+    "count": 752
+  },
+  "prov_109": {
+    "type": "province",
+    "province_code": "109",
+    "province_name": "Tỉnh Hưng Yên",
+    "count": 2154
+  },
+  "prov_111": {
+    "type": "province",
+    "province_code": "111",
+    "province_name": "Tỉnh Hà Nam",
+    "count": 1312
+  },
+  "prov_113": {
+    "type": "province",
+    "province_code": "113",
+    "province_name": "Tỉnh Nam Định",
+    "count": 864
+  },
+  "prov_115": {
+    "type": "province",
+    "province_code": "115",
+    "province_name": "Tỉnh Thái Bình",
+    "count": 852
+  },
+  "prov_117": {
+    "type": "province",
+    "province_code": "117",
+    "province_name": "Tỉnh Ninh Bình",
+    "count": 871
+  },
+  "prov_201": {
+    "type": "province",
+    "province_code": "201",
+    "province_name": "Tỉnh Hà Giang",
+    "count": 513
+  },
+  "prov_203": {
+    "type": "province",
+    "province_code": "203",
+    "province_name": "Tỉnh Cao Bằng",
+    "count": 292
+  },
+  "prov_205": {
+    "type": "province",
+    "province_code": "205",
+    "province_name": "Tỉnh Lào Cai",
+    "count": 762
+  },
+  "prov_207": {
+    "type": "province",
+    "province_code": "207",
+    "province_name": "Tỉnh Bắc Kạn",
+    "count": 346
+  },
+  "prov_209": {
+    "type": "province",
+    "province_code": "209",
+    "province_name": "Tỉnh Lạng Sơn",
+    "count": 403
+  },
+  "prov_211": {
+    "type": "province",
+    "province_code": "211",
+    "province_name": "Tỉnh Tuyên Quang",
+    "count": 565
+  },
+  "prov_213": {
+    "type": "province",
+    "province_code": "213",
+    "province_name": "Tỉnh Yên Bái",
+    "count": 561
+  },
+  "prov_215": {
+    "type": "province",
+    "province_code": "215",
+    "province_name": "Tỉnh Thái Nguyên",
+    "count": 654
+  },
+  "prov_217": {
+    "type": "province",
+    "province_code": "217",
+    "province_name": "Tỉnh Phú Thọ",
+    "count": 1076
+  },
+  "prov_219": {
+    "type": "province",
+    "province_code": "219",
+    "province_name": "Tỉnh Vĩnh Phúc",
+    "count": 1571
+  },
+  "prov_221": {
+    "type": "province",
+    "province_code": "221",
+    "province_name": "Tỉnh Bắc Giang",
+    "count": 799
+  },
+  "prov_223": {
+    "type": "province",
+    "province_code": "223",
+    "province_name": "Tỉnh Bắc Ninh",
+    "count": 729
+  },
+  "prov_225": {
+    "type": "province",
+    "province_code": "225",
+    "province_name": "Tỉnh Quảng Ninh",
+    "count": 1257
+  },
+  "prov_301": {
+    "type": "province",
+    "province_code": "301",
+    "province_name": "Tỉnh Điện Biên",
+    "count": 561
+  },
+  "prov_302": {
+    "type": "province",
+    "province_code": "302",
+    "province_name": "Tỉnh Lai Châu",
+    "count": 351
+  },
+  "prov_303": {
+    "type": "province",
+    "province_code": "303",
+    "province_name": "Tỉnh Sơn La",
+    "count": 524
+  },
+  "prov_305": {
+    "type": "province",
+    "province_code": "305",
+    "province_name": "Tỉnh Hoà Bình",
+    "count": 591
+  },
+  "prov_401": {
+    "type": "province",
+    "province_code": "401",
+    "province_name": "Tỉnh Thanh Hóa",
+    "count": 2771
+  },
+  "prov_403": {
+    "type": "province",
+    "province_code": "403",
+    "province_name": "Tỉnh Nghệ An",
+    "count": 2332
+  },
+  "prov_405": {
+    "type": "province",
+    "province_code": "405",
+    "province_name": "Tỉnh Hà Tĩnh",
+    "count": 985
+  },
+  "prov_407": {
+    "type": "province",
+    "province_code": "407",
+    "province_name": "Tỉnh Quảng Bình",
+    "count": 645
+  },
+  "prov_409": {
+    "type": "province",
+    "province_code": "409",
+    "province_name": "Tỉnh Quảng Trị",
+    "count": 339
+  },
+  "prov_411": {
+    "type": "province",
+    "province_code": "411",
+    "province_name": "Tỉnh Thừa Thiên Huế",
+    "count": 408
+  },
+  "prov_501": {
+    "type": "province",
+    "province_code": "501",
+    "province_name": "Thành phố Đà Nẵng",
+    "count": 554
+  },
+  "prov_503": {
+    "type": "province",
+    "province_code": "503",
+    "province_name": "Tỉnh Quảng Nam",
+    "count": 768
+  },
+  "prov_505": {
+    "type": "province",
+    "province_code": "505",
+    "province_name": "Tỉnh Quảng Ngãi",
+    "count": 388
+  },
+  "prov_507": {
+    "type": "province",
+    "province_code": "507",
+    "province_name": "Tỉnh Bình Định",
+    "count": 746
+  },
+  "prov_509": {
+    "type": "province",
+    "province_code": "509",
+    "province_name": "Tỉnh Phú Yên",
+    "count": 339
+  },
+  "prov_511": {
+    "type": "province",
+    "province_code": "511",
+    "province_name": "Tỉnh Khánh Hòa",
+    "count": 471
+  },
+  "prov_601": {
+    "type": "province",
+    "province_code": "601",
+    "province_name": "Tỉnh Kon Tum",
+    "count": 254
+  },
+  "prov_603": {
+    "type": "province",
+    "province_code": "603",
+    "province_name": "Tỉnh Gia Lai",
+    "count": 485
+  },
+  "prov_605": {
+    "type": "province",
+    "province_code": "605",
+    "province_name": "Tỉnh Đắk Lắk",
+    "count": 788
+  },
+  "prov_606": {
+    "type": "province",
+    "province_code": "606",
+    "province_name": "Tỉnh Đăk Nông",
+    "count": 271
+  },
+  "prov_701": {
+    "type": "province",
+    "province_code": "701",
+    "province_name": "TP. Hồ Chí Minh",
+    "count": 2381
+  },
+  "prov_703": {
+    "type": "province",
+    "province_code": "703",
+    "province_name": "Tỉnh Lâm Đồng",
+    "count": 523
+  },
+  "prov_705": {
+    "type": "province",
+    "province_code": "705",
+    "province_name": "Tỉnh Ninh Thuận",
+    "count": 281
+  },
+  "prov_707": {
+    "type": "province",
+    "province_code": "707",
+    "province_name": "Tỉnh Bình Phước",
+    "count": 528
+  },
+  "prov_709": {
+    "type": "province",
+    "province_code": "709",
+    "province_name": "Tỉnh Tây Ninh",
+    "count": 497
+  },
+  "prov_711": {
+    "type": "province",
+    "province_code": "711",
+    "province_name": "Tỉnh Bình Dương",
+    "count": 598
+  },
+  "prov_713": {
+    "type": "province",
+    "province_code": "713",
+    "province_name": "Tỉnh Đồng Nai",
+    "count": 1024
+  },
+  "prov_715": {
+    "type": "province",
+    "province_code": "715",
+    "province_name": "Tỉnh Bình Thuận",
+    "count": 519
+  },
+  "prov_717": {
+    "type": "province",
+    "province_code": "717",
+    "province_name": "Tỉnh Bà Rịa - Vũng Tàu",
+    "count": 1097
+  },
+  "prov_801": {
+    "type": "province",
+    "province_code": "801",
+    "province_name": "Tỉnh Long An",
+    "count": 705
+  },
+  "prov_803": {
+    "type": "province",
+    "province_code": "803",
+    "province_name": "Tỉnh Đồng Tháp",
+    "count": 525
+  },
+  "prov_805": {
+    "type": "province",
+    "province_code": "805",
+    "province_name": "Tỉnh An Giang",
+    "count": 421
+  },
+  "prov_807": {
+    "type": "province",
+    "province_code": "807",
+    "province_name": "Tỉnh Tiền Giang",
+    "count": 476
+  },
+  "prov_809": {
+    "type": "province",
+    "province_code": "809",
+    "province_name": "Tỉnh Vĩnh Long",
+    "count": 321
+  },
+  "prov_811": {
+    "type": "province",
+    "province_code": "811",
+    "province_name": "Tỉnh Bến Tre",
+    "count": 382
+  },
+  "prov_813": {
+    "type": "province",
+    "province_code": "813",
+    "province_name": "Tỉnh Kiên Giang",
+    "count": 635
+  },
+  "prov_815": {
+    "type": "province",
+    "province_code": "815",
+    "province_name": "Thành phố Cần Thơ",
+    "count": 445
+  },
+  "prov_816": {
+    "type": "province",
+    "province_code": "816",
+    "province_name": "Tỉnh Hậu Giang",
+    "count": 157
+  },
+  "prov_817": {
+    "type": "province",
+    "province_code": "817",
+    "province_name": "Tỉnh Trà Vinh",
+    "count": 411
+  },
+  "prov_819": {
+    "type": "province",
+    "province_code": "819",
+    "province_name": "Tỉnh Sóc Trăng",
+    "count": 429
+  },
+  "prov_821": {
+    "type": "province",
+    "province_code": "821",
+    "province_name": "Tỉnh Bạc Liêu",
+    "count": 363
+  },
+  "prov_823": {
+    "type": "province",
+    "province_code": "823",
+    "province_name": "Tỉnh Cà Mau",
+    "count": 453
+  }
+}

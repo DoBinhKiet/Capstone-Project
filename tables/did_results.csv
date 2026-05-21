@@ -1,0 +1,10 @@
+Variable,Number of Bidders_coef,Number of Bidders_se,Single-Bid Indicator_coef,Single-Bid Indicator_se,Savings Rate_coef,Savings Rate_se
+Intercept,-1.5707***,(0.4362),1.8106***,(0.0781),0.0319,(0.0567)
+post,0.2830***,(0.0485),-0.0694***,(0.0045),0.0885***,(0.0024)
+construction,-0.1946***,(0.0476),-0.0073,(0.0095),-0.0590***,(0.0052)
+post:construction,-0.1079***,(0.0327),0.0268**,(0.0102),-0.0100**,(0.0048)
+month_num,,,,,,
+post:month_num,,,,,,
+log_price,0.1225***,(0.0209),-0.0386***,(0.0038),-0.0003,(0.0028)
+N,"14,449",,"14,468",,"14,433",
+R-squared,0.032,,0.048,,0.085,
